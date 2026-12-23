@@ -19,7 +19,12 @@
 
 ## 3. Khóa so sánh ba tiêu chí
 
-
+Xét lần lượt, hòa mới xét tiếp:
+- Nhóm: Hỗ trợ đặc biệt → SkyBoss → Thường.
+- Hàng ghế: số lớn lên trước (từ cuối máy bay).
+- Chữ ghế: A → F.
+ 
+Trong code, khóa là (hạng nhóm, -hàng, chữ), khóa nhỏ hơn lên trước. Ví dụ ghế 31A nhóm Thường là (2, -31, "A").
 
 ## 4. Insertion sort: giải thuật, lưu đồ, chạy tay
 
